@@ -27,7 +27,7 @@ Documentation for the Codefair platform.
     <img src="https://img.shields.io/github/issues/fairdataihub/codefair-docs.svg?style=flat-square" alt="open issues" />
   </a>
   <a href="https://github.com/fairdataihub/codefair-docs/blob/main/LICENSE">
-    <img src="https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg" alt="license" />
+    <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="license" />
   </a>
 </p>
    
@@ -110,13 +110,8 @@ You will not need to do anything to the hosted site. Continuous Delivery has bee
 
 ## License
 
-This work is licensed under a
-[Creative Commons Attribution 4.0 International License][cc-by]. See [LICENSE](LICENSE.txt) for more information.
-
-[cc-by]: http://creativecommons.org/licenses/by/4.0/
-[cc-by-image]: https://i.creativecommons.org/l/by/4.0/88x31.png
-
-[![CC BY 4.0][cc-by-image]][cc-by]
+This work is licensed under
+[MIT](https://opensource.org/licenses/mit). See [LICENSE](LICENSE) for more information.
 
 ## Acknowledgements
 

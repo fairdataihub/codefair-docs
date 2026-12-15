@@ -6,3 +6,6 @@ allowBuilds:
 minimumReleaseAge: 7200
 blockExoticSubdeps: true
 minimumReleaseAgeStrict: true
+
+packages: 
+  - "."
